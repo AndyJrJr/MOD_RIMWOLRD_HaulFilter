@@ -1,0 +1,6 @@
+<ModMetaData>
+  <name>Hauling Filter</name>
+  <author>MrNumberz</author>
+  <description>Adds a per-pawn hauling filter using the same UI as storage containers.</description>
+  <packageId>MrN.pawnhaulingfilter</packageId>
+</ModMetaData>
